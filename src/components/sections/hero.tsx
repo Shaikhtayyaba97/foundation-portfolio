@@ -8,7 +8,7 @@ export default function Hero() {
       <Image
         src="https://picsum.photos/1800/1200"
         alt="Community volunteers working together"
-        data-ai-hint="community volunteers"
+        data-ai-hint="community service kindness"
         fill
         className="object-cover"
         priority
@@ -17,14 +17,14 @@ export default function Hero() {
       <div className="relative z-10 container mx-auto px-4 md:px-6 text-white">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-4xl font-headline font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-            Building a Brighter Future, Together.
+            Together for a Better Future.
           </h1>
           <p className="mt-6 text-lg leading-8 text-gray-200">
             HopeHarbor is dedicated to creating lasting change through community-driven projects. We believe that by empowering individuals and fostering collaboration, we can build a world where everyone has the opportunity to thrive.
           </p>
           <div className="mt-10 flex items-center justify-center gap-x-6">
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-              <Link href="#donate">Donate Now</Link>
+              <Link href="#donate">Support Us</Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="text-white border-white hover:bg-white/10">
               <Link href="#volunteer">Get Involved</Link>

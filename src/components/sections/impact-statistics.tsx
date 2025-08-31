@@ -1,25 +1,24 @@
 'use client';
 
-import { HandHelping, Target, Users } from 'lucide-react';
+import { Utensils, School, HeartPulse } from 'lucide-react';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { AnimatedCounter } from '@/components/animated-counter';
 
 const stats = [
   {
-    icon: HandHelping,
-    value: 1250000,
-    label: 'Funds Raised',
-    prefix: '$',
+    icon: Utensils,
+    value: 50000,
+    label: 'Meals Served',
   },
   {
-    icon: Users,
-    value: 85000,
-    label: 'People Helped',
+    icon: School,
+    value: 1200,
+    label: 'Children Educated',
   },
   {
-    icon: Target,
-    value: 450,
-    label: 'Projects Completed',
+    icon: HeartPulse,
+    value: 3500,
+    label: 'Patients Supported',
   },
 ];
 
@@ -45,7 +44,6 @@ export default function ImpactStatistics() {
               </CardHeader>
               <CardContent>
                 <p className="text-4xl md:text-5xl font-bold text-foreground">
-                  {stat.prefix}
                   <AnimatedCounter targetValue={stat.value} />
                 </p>
                 <p className="text-muted-foreground mt-2">{stat.label}</p>

@@ -9,10 +9,11 @@ import { cn } from "@/lib/utils";
 
 const navItems = [
   { href: "#about", label: "About Us" },
-  { href: "#projects", label: "Projects" },
-  { href: "#impact", label: "Our Impact" },
-  { href: "#stories", label: "Success Stories" },
+  { href: "#causes", label: "Our Causes" },
+  { href: "#impact", label: "Impact" },
+  { href: "#stories", label: "Stories" },
   { href: "#volunteer", label: "Volunteer" },
+  { href: "#contact", label: "Contact" },
 ];
 
 export default function Header() {
@@ -54,7 +55,7 @@ export default function Header() {
         </nav>
         <div className="hidden items-center gap-4 md:flex">
           <Button asChild>
-            <Link href="#donate">Donate Now</Link>
+            <Link href="#donate">Donate</Link>
           </Button>
         </div>
         <div className="md:hidden">
@@ -87,7 +88,7 @@ export default function Header() {
                 </nav>
                 <div className="mt-auto p-4 border-t">
                   <Button asChild className="w-full">
-                    <Link href="#donate" onClick={() => setMobileMenuOpen(false)}>Donate Now</Link>
+                    <Link href="#donate" onClick={() => setMobileMenuOpen(false)}>Donate</Link>
                   </Button>
                 </div>
               </div>
