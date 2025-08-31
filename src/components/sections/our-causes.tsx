@@ -11,19 +11,19 @@ const causes = [
   {
     title: "Food Distribution",
     description: "Providing nutritious meals to underprivileged families and individuals, ensuring no one goes hungry.",
-    imageUrl: "https://picsum.photos/600/400?random=1",
+    imageUrl: "/food-distribution.jpg",
     aiHint: "food distribution",
   },
   {
     title: "Education Support",
     description: "Empowering children with access to quality education, school supplies, and a safe learning environment.",
-    imageUrl: "https://picsum.photos/600/400?random=2",
+    imageUrl: "/education-support.jpg",
     aiHint: "children studying",
   },
   {
     title: "Healthcare Assistance",
     description: "Offering essential medical aid, health check-ups, and support to patients in need.",
-    imageUrl: "https://picsum.photos/600/400?random=3",
+    imageUrl: "/healthcare-assistance.jpg",
     aiHint: "doctor patient",
   },
 ];
@@ -49,8 +49,9 @@ export default function OurCauses() {
                       src={cause.imageUrl}
                       alt={cause.title}
                       data-ai-hint={cause.aiHint}
-                      fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-110"
+                      width={600}
+                      height={400}
+                      className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
                     />
                   </div>
               </CardHeader>

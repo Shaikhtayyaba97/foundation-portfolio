@@ -26,11 +26,12 @@ export default function AboutUs() {
           </div>
           <div className="relative h-64 lg:h-auto rounded-lg overflow-hidden shadow-lg">
             <Image
-              src="https://picsum.photos/800/600"
+              src="/our-story.jpg"
               alt="Team of volunteers"
               data-ai-hint="diverse team"
-              fill
-              className="object-cover"
+              width={800}
+              height={600}
+              className="object-cover w-full h-full"
             />
           </div>
         </div>
