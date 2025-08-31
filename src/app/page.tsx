@@ -7,6 +7,7 @@ import SuccessStories from '@/components/sections/success-stories';
 import DonationSection from '@/components/sections/donation';
 import VolunteerSignup from '@/components/sections/volunteer-signup';
 import Contact from '@/components/sections/contact';
+import { AnimatedSection } from '@/components/animated-section';
 import Footer from '@/components/layout/footer';
 
 export default function Home() {
@@ -15,13 +16,27 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
-        <AboutUs />
-        <OurCauses />
-        <ImpactStatistics />
-        <SuccessStories />
-        <DonationSection />
-        <VolunteerSignup />
-        <Contact />
+        <AnimatedSection>
+          <AboutUs />
+        </AnimatedSection>
+        <AnimatedSection>
+          <OurCauses />
+        </AnimatedSection>
+        <AnimatedSection>
+          <ImpactStatistics />
+        </AnimatedSection>
+        <AnimatedSection>
+          <SuccessStories />
+        </AnimatedSection>
+        <AnimatedSection>
+          <DonationSection />
+        </AnimatedSection>
+        <AnimatedSection>
+          <VolunteerSignup />
+        </AnimatedSection>
+        <AnimatedSection>
+          <Contact />
+        </AnimatedSection>
       </main>
       <Footer />
     </div>
