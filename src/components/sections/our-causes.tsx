@@ -11,19 +11,19 @@ const causes = [
   {
     title: "Food Distribution",
     description: "Providing nutritious meals to underprivileged families and individuals, ensuring no one goes hungry.",
-    imageUrl: "/food-distribution.jpg",
+    imageUrl: "/food.png",
     aiHint: "food distribution",
   },
   {
     title: "Education Support",
     description: "Empowering children with access to quality education, school supplies, and a safe learning environment.",
-    imageUrl: "/education-support.jpg",
+    imageUrl: "/education.png",
     aiHint: "children studying",
   },
   {
     title: "Healthcare Assistance",
     description: "Offering essential medical aid, health check-ups, and support to patients in need.",
-    imageUrl: "/healthcare-assistance.jpg",
+    imageUrl: "/medical.png",
     aiHint: "doctor patient",
   },
 ];

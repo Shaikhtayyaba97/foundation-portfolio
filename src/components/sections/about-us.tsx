@@ -26,7 +26,7 @@ export default function AboutUs() {
           </div>
           <div className="relative h-64 lg:h-auto rounded-lg overflow-hidden shadow-lg">
             <Image
-              src="/our-story.jpg"
+              src="/about.png"
               alt="Team of volunteers"
               data-ai-hint="diverse team"
               width={800}
