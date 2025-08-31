@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section className="relative w-full h-[80vh] min-h-[600px] flex items-center justify-center text-center p-0 overflow-hidden">
       <Image
-        src="https://picsum.photos/1800/1200"
+        src="/hero1.png"
         alt="Community volunteers working together"
         data-ai-hint="community service kindness"
         fill
