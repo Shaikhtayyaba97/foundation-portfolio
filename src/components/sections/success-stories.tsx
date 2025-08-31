@@ -19,7 +19,7 @@ const stories = [
   },
   {
     quote:
-      "Thanks to the tutoring program, I was the first in my family to go to college. HopeHarbor gave me the confidence and resources I needed to pursue my dreams.",
+      "Thanks to the tutoring program, I was the first in my family to go to college. Ummeed Foundation gave me the confidence and resources I needed to pursue my dreams.",
     name: "David Chen",
     location: "Scholarship Recipient",
     avatar: "https://i.pravatar.cc/150?u=a042581f4e29026708d",

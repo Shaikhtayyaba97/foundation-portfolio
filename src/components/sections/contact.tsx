@@ -40,8 +40,8 @@ export default function Contact() {
             <CardContent>
               <CardTitle className="text-xl mb-2">Email</CardTitle>
               <CardDescription>
-                 <a href="mailto:contact@hopeharbor.org" className="hover:text-primary transition-colors">
-                  contact@hopeharbor.org
+                 <a href="mailto:contact@ummeedfoundation.org" className="hover:text-primary transition-colors">
+                  contact@ummeedfoundation.org
                 </a>
               </CardDescription>
             </CardContent>

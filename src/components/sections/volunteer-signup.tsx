@@ -18,7 +18,7 @@ const formSchema = z.object({
 
 type Volunteer = z.infer<typeof formSchema>;
 
-const LOCAL_STORAGE_KEY = 'hopeharbor_volunteers';
+const LOCAL_STORAGE_KEY = 'ummeedfoundation_volunteers';
 
 export default function VolunteerSignup() {
   const { toast } = useToast();

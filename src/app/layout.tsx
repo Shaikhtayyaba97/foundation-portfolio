@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'HopeHarbor',
+  title: 'Ummeed Foundation',
   description: 'A non-profit charity organization dedicated to making a difference.',
 };
 

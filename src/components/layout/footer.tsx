@@ -8,10 +8,10 @@ export default function Footer() {
         <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
           <Link href="/" className="flex items-center gap-2">
             <Heart className="h-6 w-6 text-primary" />
-            <span className="text-xl font-bold font-headline">HopeHarbor</span>
+            <span className="text-xl font-bold font-headline">Ummeed Foundation</span>
           </Link>
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} HopeHarbor. All rights reserved.
+            © {new Date().getFullYear()} Ummeed Foundation. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <Link href="#" className="text-muted-foreground hover:text-primary">

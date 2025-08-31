@@ -20,7 +20,7 @@ export default function Hero() {
             Together for a Better Future.
           </h1>
           <p className="mt-6 text-lg leading-8 text-gray-200">
-            HopeHarbor is dedicated to creating lasting change through community-driven projects. We believe that by empowering individuals and fostering collaboration, we can build a world where everyone has the opportunity to thrive.
+            Ummeed Foundation is dedicated to creating lasting change through community-driven projects. We believe that by empowering individuals and fostering collaboration, we can build a world where everyone has the opportunity to thrive.
           </p>
           <div className="mt-10 flex items-center justify-center gap-x-6">
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">

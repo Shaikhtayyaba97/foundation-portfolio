@@ -39,7 +39,7 @@ export default function Header() {
         <Link href="/" className="flex items-center gap-2">
           <Heart className="h-8 w-8 text-primary" />
           <span className="text-2xl font-bold font-headline text-foreground">
-            HopeHarbor
+            Ummeed Foundation
           </span>
         </Link>
         <nav className="hidden items-center gap-6 md:flex">
@@ -71,7 +71,7 @@ export default function Header() {
                 <div className="flex justify-between items-center p-4 border-b">
                    <Link href="/" className="flex items-center gap-2" onClick={() => setMobileMenuOpen(false)}>
                     <Heart className="h-6 w-6 text-primary" />
-                    <span className="text-xl font-bold font-headline">HopeHarbor</span>
+                    <span className="text-xl font-bold font-headline">Ummeed Foundation</span>
                   </Link>
                 </div>
                 <nav className="flex flex-col gap-6 p-4">

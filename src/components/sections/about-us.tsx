@@ -18,7 +18,7 @@ export default function AboutUs() {
               Our Story
             </h2>
             <p className="text-muted-foreground">
-              Founded in 2010, HopeHarbor started with a simple yet powerful idea: that collective action can solve our communities' most pressing challenges. From a small group of passionate volunteers, we've grown into a thriving non-profit that has touched thousands of lives.
+              Founded in 2010, Ummeed Foundation started with a simple yet powerful idea: that collective action can solve our communities' most pressing challenges. From a small group of passionate volunteers, we've grown into a thriving non-profit that has touched thousands of lives.
             </p>
             <p className="text-muted-foreground">
               Our mission is to provide sustainable solutions for education, healthcare, and environmental conservation. We work hand-in-hand with local communities, ensuring our projects are culturally sensitive and create long-term, positive impact.
